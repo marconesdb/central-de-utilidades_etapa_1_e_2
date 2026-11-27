@@ -1,0 +1,6 @@
+body { font-family: system-ui, Arial, sans-serif; background: #f3f6fc; color: #14213d; margin: 0; }
+.etapa { max-width: 640px; margin: 15vh auto; padding: 0 1.5rem; }
+h1 { font-size: 2.4rem; margin-bottom: .5rem; }
+.dica { color: #5b6784; font-size: .9rem; }
+.btn { background: #0b5fd9; color: #fff; border: 0; border-radius: 7px; padding: .75rem 1.2rem; font: inherit; font-weight: 600; cursor: pointer; margin-top: 1rem; }
+.btn:hover { background: #0949ab; }
